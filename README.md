@@ -3,7 +3,6 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.3.0-blue.svg)](CHANGELOG.md)
-[![CI](https://github.com/khaledahmedmossad/Yggdrasil/actions/workflows/ci.yml/badge.svg)](https://github.com/khaledahmedmossad/Yggdrasil/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-pytest-green.svg)](tests/)
 
 **Find risky Active Directory delegation before an attacker does.**
